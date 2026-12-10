@@ -2,113 +2,258 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <title>Alejandro Gómez Amaro</title>
-  <link href="https://fonts.googleapis.com/css?family=Anton:400|Bebas+Neue:400&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Courier+Prime:400,700&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alejandro Gómez Amaro · Computer Engineering</title>
+  <meta name="description" content="Portfolio of Alejandro Gómez Amaro, Computer Engineering student at the University of Córdoba, interested in software development and cybersecurity.">
+  <meta name="author" content="Alejandro Gómez Amaro">
+  <meta name="theme-color" content="#0b0f14">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Alejandro Gómez Amaro · Computer Engineering">
+  <meta property="og:description" content="Computer Engineering student at the University of Córdoba. Software development & cybersecurity.">
+  <meta property="og:url" content="https://alegomezamaro.github.io/">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/113370239?v=4">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- HEADER -->
-  <header>
-    <div class="container">
-      <h1 class="main-title">
-        <span class="block">ALEJANDRO GÓMEZ AMARO</span>
-      </h1>
-      <h2 class="subtitle">Computer Engineering</h2>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo" aria-label="Home">
+        <span class="mono">&lt;</span>AGA<span class="mono">/&gt;</span>
+      </a>
+      <nav class="nav__links" id="nav-links" aria-label="Main">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="lang" id="lang-toggle" type="button" aria-label="Cambiar a español">ES</button>
+        <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <nav>
-    <ul>
-      <li><a href="#about">About me</a></li>
-      <li><a href="#projects">My projects</a></li>
-      <li><a href="#skills">My skills</a></li>
-      <li><a href="#contact">Contact me</a></li>
-    </ul>
-  </nav>
-
-  <main>
-    <!-- ABOUT -->
-    <section id="about">
-      <h2>About me</h2>
-      <p>
-        Currently pursuing a degree in Computer Engineering at the University of Córdoba, with a strong interest in software development and cybersecurity.<br>
-        I’m learning C++ and Python, combining academic training with online courses and hands-on projects. Passionate about continuous learning, teamwork, and building innovative tech solutions.<br>
-        Open to collaboration, networking, and new learning opportunities in the tech world.
-      </p>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow mono"><span class="dot"></span> <span data-i18n="hero.status">Open to internships &amp; collaborations</span></p>
+          <h1>Alejandro<br><span class="grad">Gómez Amaro</span></h1>
+          <p class="hero__role mono"><span class="prompt">$</span> <span id="typed" aria-live="polite">Computer Engineering student</span><span class="caret" aria-hidden="true"></span></p>
+          <p class="hero__lead" data-i18n="hero.lead">I study Computer Engineering at the University of Córdoba and build software with C, C++, Python and Java. I'm especially interested in software development and cybersecurity.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects" data-i18n="hero.cta1">View projects</a>
+            <a class="btn btn--ghost" href="#contact" data-i18n="hero.cta2">Get in touch</a>
+          </div>
+          <ul class="socials" aria-label="Social links">
+            <li><a href="https://github.com/alegomezamaro" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            </a></li>
+            <li><a href="https://www.linkedin.com/in/alegomezamaro/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+            </a></li>
+            <li><a href="mailto:alexgoama@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+            </a></li>
+          </ul>
+        </div>
+        <div class="hero__visual">
+          <div class="avatar">
+            <img src="https://avatars.githubusercontent.com/u/113370239?v=4" alt="Alejandro Gómez Amaro" width="260" height="260">
+          </div>
+          <div class="terminal" aria-hidden="true">
+            <div class="terminal__bar"><i></i><i></i><i></i><span>whoami.sh</span></div>
+            <pre class="mono"><span class="k">const</span> me = {
+  name: <span class="s">"Alejandro"</span>,
+  based: <span class="s">"Córdoba, ES"</span>,
+  focus: [<span class="s">"software"</span>, <span class="s">"security"</span>],
+  learning: <span class="b">true</span>
+};</pre>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section id="projects">
-      <h2>My projects</h2>
-      <div id="repos" class="repos-grid">
-        <!-- JS injecta aquí los repos pinned -->
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__num mono">01</span>
+          <h2 data-i18n="about.title">About me</h2>
+        </header>
+        <div class="about">
+          <div class="about__text">
+            <p data-i18n="about.p1">I'm a Computer Engineering student at the University of Córdoba (Spain). I enjoy understanding how things work at a low level, which is why C and C++ have been my main languages, and I'm currently expanding into Python and Java.</p>
+            <p data-i18n="about.p2">I combine university training with online courses and personal projects. I'm interested in cybersecurity, clean software design and working in teams where I can keep learning.</p>
+            <p data-i18n="about.p3">I'm open to internships, collaborations and new opportunities in the tech world.</p>
+          </div>
+          <ul class="facts">
+            <li><span class="facts__k mono" data-i18n="facts.loc">Location</span><span>Córdoba, Spain</span></li>
+            <li><span class="facts__k mono" data-i18n="facts.study">Studying</span><span data-i18n="facts.studyv">Computer Engineering · UCO</span></li>
+            <li><span class="facts__k mono" data-i18n="facts.focus">Focus</span><span data-i18n="facts.focusv">Software dev · Cybersecurity</span></li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <!-- SKILLS -->
-    <section id="skills">
-      <h2>My skills</h2>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <img src="assets/cpp.svg" alt="C++">
-          <span>C++</span>
-        </div>
-        <div class="skill-card">
-          <img src="assets/c.svg" alt="C">
-          <span>C</span>
-        </div>
-        <div class="skill-card">
-          <img src="assets/plsql.svg" alt="PL/SQL">
-          <span>PL/SQL</span>
-        </div>
-        <div class="skill-card">
-          <img src="assets/sql.svg" alt="SQL">
-          <span>SQL</span>
-        </div>
-        <div class="skill-card">
-          <img src="assets/github.svg" alt="GitHub">
-          <span>GitHub</span>
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__num mono">02</span>
+          <h2 data-i18n="skills.title">Skills</h2>
+        </header>
+        <div class="skills">
+          <article class="card skill-group">
+            <h3 data-i18n="skills.prog">Programming</h3>
+            <ul class="chips">
+              <li><img src="https://skillicons.dev/icons?i=c" alt="" loading="lazy">C</li>
+              <li><img src="https://skillicons.dev/icons?i=cpp" alt="" loading="lazy">C++</li>
+              <li><img src="https://skillicons.dev/icons?i=py" alt="" loading="lazy">Python</li>
+              <li><img src="https://skillicons.dev/icons?i=java" alt="" loading="lazy">Java</li>
+              <li><img src="https://skillicons.dev/icons?i=spring" alt="" loading="lazy">Spring Boot</li>
+            </ul>
+          </article>
+          <article class="card skill-group">
+            <h3 data-i18n="skills.data">Web &amp; Databases</h3>
+            <ul class="chips">
+              <li><img src="https://skillicons.dev/icons?i=html" alt="" loading="lazy">HTML</li>
+              <li><img src="https://skillicons.dev/icons?i=css" alt="" loading="lazy">CSS</li>
+              <li><img src="https://skillicons.dev/icons?i=mysql" alt="" loading="lazy">SQL</li>
+              <li><span class="chip__txt mono">PL</span>PL/SQL</li>
+            </ul>
+          </article>
+          <article class="card skill-group">
+            <h3 data-i18n="skills.tools">Tools &amp; Systems</h3>
+            <ul class="chips">
+              <li><img src="https://skillicons.dev/icons?i=git" alt="" loading="lazy">Git</li>
+              <li><img src="https://skillicons.dev/icons?i=github" alt="" loading="lazy">GitHub</li>
+              <li><img src="https://skillicons.dev/icons?i=linux" alt="" loading="lazy">Linux</li>
+              <li><img src="https://skillicons.dev/icons?i=ubuntu" alt="" loading="lazy">Ubuntu</li>
+              <li><img src="https://skillicons.dev/icons?i=bash" alt="" loading="lazy">Bash</li>
+              <li><img src="https://skillicons.dev/icons?i=vscode" alt="" loading="lazy">VS Code</li>
+            </ul>
+          </article>
+          <article class="card skill-group">
+            <h3 data-i18n="skills.soft">Soft skills</h3>
+            <ul class="chips chips--plain">
+              <li data-i18n="soft.1">Teamwork</li>
+              <li data-i18n="soft.2">Problem solving</li>
+              <li data-i18n="soft.3">Continuous learning</li>
+              <li data-i18n="soft.4">Communication</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
 
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__num mono">03</span>
+          <h2 data-i18n="projects.title">Projects</h2>
+        </header>
+        <div class="projects">
+          <a class="card project" href="https://github.com/alegomezamaro/ProyectoProgramacionWeb" target="_blank" rel="noopener">
+            <div class="project__top">
+              <svg class="project__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
+              <span class="project__year mono">2025–26</span>
+            </div>
+            <h3>Nautical Club Manager</h3>
+            <p data-i18n="p.web">Team web app for the Web Programming course: management of members, boats, rentals and bookings, with MVC views and a REST API.</p>
+            <ul class="tags mono"><li>Java 21</li><li>Spring Boot</li><li>Thymeleaf</li><li>MySQL</li></ul>
+          </a>
+          <a class="card project" href="https://github.com/alegomezamaro/ProyectoIngenieriaSoftware" target="_blank" rel="noopener">
+            <div class="project__top">
+              <svg class="project__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
+              <span class="project__year mono">2024–25</span>
+            </div>
+            <h3>SICUE UCO</h3>
+            <p data-i18n="p.se">Software Engineering final project: an app to manage SICUE exchange applications and course-recognition plans for students, lecturers and admins.</p>
+            <ul class="tags mono"><li>C++</li><li>OOP</li><li data-i18n="tag.team">Teamwork</li></ul>
+          </a>
+          <a class="card project" href="https://github.com/alegomezamaro/IngenieriaInformaticaUCO" target="_blank" rel="noopener">
+            <div class="project__top">
+              <svg class="project__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
+              <span class="project__year mono" data-i18n="p.ongoing">Ongoing</span>
+            </div>
+            <h3>Ingeniería Informática UCO</h3>
+            <p data-i18n="p.uco">Notes, assignments and lab work from my whole degree, organised by subject and shared as a resource for other students.</p>
+            <ul class="tags mono"><li>C++</li><li>C</li><li>Python</li><li>Assembly</li></ul>
+          </a>
+          <a class="card project" href="https://github.com/alegomezamaro/alegomezamaro.github.io" target="_blank" rel="noopener">
+            <div class="project__top">
+              <svg class="project__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
+              <span class="project__year mono">2025</span>
+            </div>
+            <h3>Portfolio</h3>
+            <p data-i18n="p.portfolio">This website: a responsive, bilingual portfolio built with plain HTML, CSS and JavaScript.</p>
+            <ul class="tags mono"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+          </a>
+        </div>
+        <p class="more"><a class="link" href="https://github.com/alegomezamaro?tab=repositories" target="_blank" rel="noopener" data-i18n="projects.more">See all repositories on GitHub →</a></p>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__num mono">04</span>
+          <h2 data-i18n="edu.title">Education</h2>
+        </header>
+        <ol class="timeline">
+          <li class="timeline__item">
+            <span class="timeline__date mono" data-i18n="edu.date">In progress</span>
+            <h3 data-i18n="edu.degree">Bachelor's Degree in Computer Engineering</h3>
+            <p class="timeline__org"><a class="link" href="https://www.uco.es/eps/es/descripcion-ing-informatica" target="_blank" rel="noopener">Universidad de Córdoba · Escuela Politécnica Superior</a></p>
+            <p data-i18n="edu.desc">Programming, data structures, databases, operating systems, networks, software engineering and web development.</p>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__date mono" data-i18n="edu.date2">Continuous</span>
+            <h3 data-i18n="edu.self">Self-directed learning</h3>
+            <p data-i18n="edu.selfdesc">Online courses and personal projects focused on C++, Python and cybersecurity fundamentals.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
     <!-- CONTACT -->
-    <section id="contact">
-      <h2>Contact me</h2>
-      <p>Email: <a href="mailto:alexgoama@gmail.com">alexgoama@gmail.com</a></p>
-      <p>LinkedIn: <a href="https://www.linkedin.com/in/alegomezamaro/" target="_blank">/alegomezamaro</a></p>
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact card">
+          <span class="section__num mono">05</span>
+          <h2 data-i18n="contact.title">Let's talk</h2>
+          <p data-i18n="contact.text">Have an internship, a project or just want to connect? My inbox is always open.</p>
+          <div class="hero__cta contact__cta">
+            <a class="btn btn--primary" href="mailto:alexgoama@gmail.com" data-i18n="contact.email">Send an email</a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/alegomezamaro/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    &copy; Alejandro Gómez Amaro 2025 
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year">2026</span> Alejandro Gómez Amaro</span>
+      <a class="link" href="#top" data-i18n="footer.top">Back to top ↑</a>
+    </div>
   </footer>
 
-  <script>
-    const githubUser = "alegomezamaro";
-    const reposUrl = `https://api.github.com/users/${githubUser}/repos?per_page=6&sort=updated`;
-
-    fetch(reposUrl)
-      .then(res => res.json())
-      .then(repos => {
-        // Ordenar por fecha de actualización por si acaso
-        repos.sort((a, b) => new Date(b.updated_at) - new Date(a.updated_at));
-        const grid = document.getElementById('repos');
-        repos.slice(0, 6).forEach(repo => {
-          const card = document.createElement('a');
-          card.className = 'repo-card';
-          card.href = repo.html_url;
-          card.target = '_blank';
-          card.innerHTML = `
-            <h3>${repo.name}</h3>
-            <p>${repo.description ? repo.description : ''}</p>
-            <span class="lang">${repo.language ? repo.language : ''}</span>
-          `;
-          grid.appendChild(card);
-        });
-      });
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
