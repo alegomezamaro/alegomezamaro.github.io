@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alejandro Gómez Amaro · Computer Engineering</title>
-  <meta name="description" content="Portfolio of Alejandro Gómez Amaro, Computer Engineering student at the University of Córdoba, interested in software development and cybersecurity.">
+  <meta name="description" content="Portfolio of Alejandro Gómez Amaro, Computer Engineering student at the University of Córdoba: C/C++, embedded and real-time systems, parallel computing, Java and Spring Boot.">
   <meta name="author" content="Alejandro Gómez Amaro">
   <meta name="theme-color" content="#0b0f14">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Alejandro Gómez Amaro · Computer Engineering">
-  <meta property="og:description" content="Computer Engineering student at the University of Córdoba. Software development & cybersecurity.">
+  <meta property="og:description" content="Computer Engineering student at the University of Córdoba. C/C++ · Embedded & real-time systems · Parallel computing · Java & Spring Boot.">
   <meta property="og:url" content="https://alegomezamaro.github.io/">
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/113370239?v=4">
 
@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -32,6 +32,7 @@
         <a href="#about" data-i18n="nav.about">About</a>
         <a href="#skills" data-i18n="nav.skills">Skills</a>
         <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
         <a href="#education" data-i18n="nav.education">Education</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
@@ -49,10 +50,10 @@
     <section class="hero">
       <div class="container hero__inner">
         <div class="hero__text">
-          <p class="eyebrow mono"><span class="dot"></span> <span data-i18n="hero.status">Open to internships &amp; collaborations</span></p>
+          <p class="eyebrow mono"><span class="dot"></span> <span data-i18n="hero.status">Open to work · Software, embedded &amp; security</span></p>
           <h1>Alejandro<br><span class="grad">Gómez Amaro</span></h1>
           <p class="hero__role mono"><span class="prompt">$</span> <span id="typed" aria-live="polite">Computer Engineering student</span><span class="caret" aria-hidden="true"></span></p>
-          <p class="hero__lead" data-i18n="hero.lead">I study Computer Engineering at the University of Córdoba and build software with C, C++, Python and Java. I'm especially interested in software development and cybersecurity.</p>
+          <p class="hero__lead" data-i18n="hero.lead">Computer Engineering student at the University of Córdoba, majoring in Computer Engineering (hardware &amp; systems). I work mostly in C and C++, from embedded and real-time systems to parallel computing, and I also build web apps with Java and Spring Boot.</p>
           <div class="hero__cta">
             <a class="btn btn--primary" href="#projects" data-i18n="hero.cta1">View projects</a>
             <a class="btn btn--ghost" href="#contact" data-i18n="hero.cta2">Get in touch</a>
@@ -78,8 +79,8 @@
             <pre class="mono"><span class="k">const</span> me = {
   name: <span class="s">"Alejandro"</span>,
   based: <span class="s">"Córdoba, ES"</span>,
-  focus: [<span class="s">"software"</span>, <span class="s">"security"</span>],
-  learning: <span class="b">true</span>
+  focus: [<span class="s">"embedded"</span>, <span class="s">"parallel"</span>, <span class="s">"security"</span>],
+  graduating: <span class="b">2027</span>
 };</pre>
           </div>
         </div>
@@ -95,14 +96,15 @@
         </header>
         <div class="about">
           <div class="about__text">
-            <p data-i18n="about.p1">I'm a Computer Engineering student at the University of Córdoba (Spain). I enjoy understanding how things work at a low level, which is why C and C++ have been my main languages, and I'm currently expanding into Python and Java.</p>
-            <p data-i18n="about.p2">I combine university training with online courses and personal projects. I'm interested in cybersecurity, clean software design and working in teams where I can keep learning.</p>
-            <p data-i18n="about.p3">I'm open to internships, collaborations and new opportunities in the tech world.</p>
+            <p data-i18n="about.p1">I'm a Computer Engineering student at the University of Córdoba (Spain), majoring in Computer Engineering (hardware &amp; systems). I'm drawn to low-level software development, embedded systems and cybersecurity.</p>
+            <p data-i18n="about.p2">My technical foundation is C and C++: data structures, systems programming on Linux and parallel computing with OpenMP and MPI. I've programmed ARM and ESP32 microcontrollers, and I'm developing my final-year project on real-time CAN-bus telemetry with the UCO Electric Racing Team. I've also built Java and Spring Boot applications as part of Scrum teams.</p>
+            <p data-i18n="about.p3">I'm Treasurer and Social Media Officer of the EPSC Student Council, and I'm looking for opportunities to start my professional career in software development, embedded systems or cybersecurity.</p>
           </div>
           <ul class="facts">
             <li><span class="facts__k mono" data-i18n="facts.loc">Location</span><span>Córdoba, Spain</span></li>
             <li><span class="facts__k mono" data-i18n="facts.study">Studying</span><span data-i18n="facts.studyv">Computer Engineering · UCO</span></li>
-            <li><span class="facts__k mono" data-i18n="facts.focus">Focus</span><span data-i18n="facts.focusv">Software dev · Cybersecurity</span></li>
+            <li><span class="facts__k mono" data-i18n="facts.grad">Graduating</span><span>2027</span></li>
+            <li><span class="facts__k mono" data-i18n="facts.focus">Focus</span><span data-i18n="facts.focusv">Embedded · Parallel · Security</span></li>
           </ul>
         </div>
       </div>
@@ -123,36 +125,63 @@
               <li><img src="https://skillicons.dev/icons?i=cpp" alt="" loading="lazy">C++</li>
               <li><img src="https://skillicons.dev/icons?i=py" alt="" loading="lazy">Python</li>
               <li><img src="https://skillicons.dev/icons?i=java" alt="" loading="lazy">Java</li>
-              <li><img src="https://skillicons.dev/icons?i=spring" alt="" loading="lazy">Spring Boot</li>
+              <li><span class="chip__txt chip__txt--alt mono">asm</span>MIPS assembly</li>
+              <li><span class="chip__txt chip__txt--alt mono">vh</span>VHDL</li>
             </ul>
           </article>
           <article class="card skill-group">
-            <h3 data-i18n="skills.data">Web &amp; Databases</h3>
+            <h3 data-i18n="skills.embedded">Embedded &amp; real-time</h3>
             <ul class="chips">
+              <li><img src="https://skillicons.dev/icons?i=arduino" alt="" loading="lazy">ESP32 · ESP-IDF</li>
+              <li><span class="chip__txt chip__txt--alt mono">arm</span>ARM LPC2300 · Keil</li>
+              <li><span class="chip__txt chip__txt--alt mono">can</span>CAN bus</li>
+              <li><span class="chip__txt chip__txt--alt mono">tlm</span><span data-i18n="skills.telemetry">Telemetry</span></li>
+              <li><span class="chip__txt chip__txt--alt mono">rma</span><span data-i18n="skills.rma">RMA scheduling · AADL</span></li>
+              <li><span class="chip__txt chip__txt--alt mono">pcb</span>OrCAD · PCB</li>
+            </ul>
+          </article>
+          <article class="card skill-group">
+            <h3 data-i18n="skills.systems">Systems &amp; parallel computing</h3>
+            <ul class="chips">
+              <li><img src="https://skillicons.dev/icons?i=linux" alt="" loading="lazy">Linux</li>
+              <li><img src="https://skillicons.dev/icons?i=bash" alt="" loading="lazy">Bash</li>
+              <li><img src="https://skillicons.dev/icons?i=docker" alt="" loading="lazy">Docker</li>
+              <li><span class="chip__txt chip__txt--alt mono">omp</span>OpenMP</li>
+              <li><span class="chip__txt chip__txt--alt mono">mpi</span>MPI</li>
+              <li><img src="https://skillicons.dev/icons?i=git" alt="" loading="lazy">Git</li>
+              <li><img src="https://skillicons.dev/icons?i=github" alt="" loading="lazy">GitHub</li>
+            </ul>
+          </article>
+          <article class="card skill-group">
+            <h3 data-i18n="skills.data">Web, databases &amp; networks</h3>
+            <ul class="chips">
+              <li><img src="https://skillicons.dev/icons?i=spring" alt="" loading="lazy">Spring Boot</li>
               <li><img src="https://skillicons.dev/icons?i=html" alt="" loading="lazy">HTML</li>
               <li><img src="https://skillicons.dev/icons?i=css" alt="" loading="lazy">CSS</li>
               <li><img src="https://skillicons.dev/icons?i=mysql" alt="" loading="lazy">SQL</li>
               <li><span class="chip__txt mono">PL</span>PL/SQL</li>
+              <li><span class="chip__txt chip__txt--alt mono">ws</span>Wireshark</li>
+              <li><span class="chip__txt chip__txt--alt mono">pt</span>Packet Tracer</li>
             </ul>
           </article>
           <article class="card skill-group">
-            <h3 data-i18n="skills.tools">Tools &amp; Systems</h3>
-            <ul class="chips">
-              <li><img src="https://skillicons.dev/icons?i=git" alt="" loading="lazy">Git</li>
-              <li><img src="https://skillicons.dev/icons?i=github" alt="" loading="lazy">GitHub</li>
-              <li><img src="https://skillicons.dev/icons?i=linux" alt="" loading="lazy">Linux</li>
-              <li><img src="https://skillicons.dev/icons?i=ubuntu" alt="" loading="lazy">Ubuntu</li>
-              <li><img src="https://skillicons.dev/icons?i=bash" alt="" loading="lazy">Bash</li>
-              <li><img src="https://skillicons.dev/icons?i=vscode" alt="" loading="lazy">VS Code</li>
+            <h3 data-i18n="skills.method">Software engineering</h3>
+            <ul class="chips chips--plain">
+              <li>Scrum</li>
+              <li>UML</li>
+              <li data-i18n="skills.req">IEEE 830 requirements</li>
+              <li data-i18n="skills.tests">Unit testing</li>
+              <li data-i18n="skills.ai">Expert systems (CLIPS)</li>
             </ul>
           </article>
           <article class="card skill-group">
             <h3 data-i18n="skills.soft">Soft skills</h3>
             <ul class="chips chips--plain">
               <li data-i18n="soft.1">Teamwork</li>
-              <li data-i18n="soft.2">Problem solving</li>
-              <li data-i18n="soft.3">Continuous learning</li>
+              <li data-i18n="soft.2">Project management</li>
+              <li data-i18n="soft.3">Student representation</li>
               <li data-i18n="soft.4">Communication</li>
+              <li data-i18n="soft.5">Event organisation</li>
             </ul>
           </article>
         </div>
@@ -167,23 +196,41 @@
           <h2 data-i18n="projects.title">Projects</h2>
         </header>
         <div class="projects">
-          <a class="card project" href="https://github.com/alegomezamaro/ProyectoProgramacionWeb" target="_blank" rel="noopener">
+          <article class="card project project--wide">
+            <div class="project__top">
+              <svg class="project__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg>
+              <span class="project__year mono"><span data-i18n="p.tfgbadge">Final-year project</span> · 2026–27</span>
+            </div>
+            <h3 data-i18n="p.tfgtitle">Real-time monitoring of an electric racing motorcycle</h3>
+            <p data-i18n="p.tfg">Final-year project with the UCO Electric Racing Team (MotoStudent): reading and decoding CAN-bus frames, integrating temperature and current sensors, designing the electronics (protoboard and PCB) with low-level C++ firmware, and streaming telemetry wirelessly to the pits in real time over long-range IoT links.</p>
+            <ul class="tags mono"><li>C++</li><li>CAN bus</li><li data-i18n="tag.embedded">Embedded</li><li data-i18n="tag.telemetry">Telemetry</li><li>PCB</li><li>IoT</li></ul>
+          </article>
+          <article class="card project">
+            <div class="project__top">
+              <svg class="project__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+              <span class="project__year mono">2025</span>
+            </div>
+            <h3 data-i18n="p.mpititle">MPICH cluster with Docker</h3>
+            <p data-i18n="p.mpi">Parallel Architectures project: an MPICH cluster built from custom Docker images (base, onbuild and cluster) with Bash automation scripts, to compile and run MPI programs in C distributed across several nodes.</p>
+            <ul class="tags mono"><li>C</li><li>MPI</li><li>Docker</li><li>Bash</li></ul>
+          </article>
+          <a class="card project" href="https://github.com/alegomezamaro/GestionClubNautico" target="_blank" rel="noopener">
             <div class="project__top">
               <svg class="project__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
               <span class="project__year mono">2025–26</span>
             </div>
-            <h3>Nautical Club Manager</h3>
-            <p data-i18n="p.web">Team web app for the Web Programming course: management of members, boats, rentals and bookings, with MVC views and a REST API.</p>
+            <h3 data-i18n="p.webtitle">Nautical Club Manager</h3>
+            <p data-i18n="p.web">Spring Boot web app built as a Scrum team for the Web Programming course: manages members, families, boats, skippers, rentals, bookings and enrolments, with MVC views and a REST API.</p>
             <ul class="tags mono"><li>Java 21</li><li>Spring Boot</li><li>Thymeleaf</li><li>MySQL</li></ul>
           </a>
-          <a class="card project" href="https://github.com/alegomezamaro/ProyectoIngenieriaSoftware" target="_blank" rel="noopener">
+          <a class="card project" href="https://github.com/alegomezamaro/SicueUCO" target="_blank" rel="noopener">
             <div class="project__top">
               <svg class="project__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
               <span class="project__year mono">2024–25</span>
             </div>
             <h3>SICUE UCO</h3>
-            <p data-i18n="p.se">Software Engineering final project: an app to manage SICUE exchange applications and course-recognition plans for students, lecturers and admins.</p>
-            <ul class="tags mono"><li>C++</li><li>OOP</li><li data-i18n="tag.team">Teamwork</li></ul>
+            <p data-i18n="p.se">Software Engineering project in C++: an app to manage SICUE exchange applications and course-recognition plans, with student, lecturer and administrator profiles.</p>
+            <ul class="tags mono"><li>C++</li><li>OOP</li><li>UML</li><li data-i18n="tag.team">Teamwork</li></ul>
           </a>
           <a class="card project" href="https://github.com/alegomezamaro/IngenieriaInformaticaUCO" target="_blank" rel="noopener">
             <div class="project__top">
@@ -208,24 +255,50 @@
       </div>
     </section>
 
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__num mono">04</span>
+          <h2 data-i18n="exp.title">Experience</h2>
+        </header>
+        <ol class="timeline">
+          <li class="timeline__item">
+            <span class="timeline__date mono"><span data-i18n="exp.date1">Oct 2026 – Present</span></span>
+            <h3 data-i18n="exp.role1">Treasurer · Student Council</h3>
+            <p class="timeline__org">Escuela Politécnica Superior de Córdoba · <span data-i18n="exp.type">Part-time · Hybrid</span></p>
+            <p data-i18n="exp.desc1">Financial management, budget control and handling of the council's funding; planning and delivering infrastructure and service improvements for the school's students.</p>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__date mono"><span data-i18n="exp.date2">Oct 2025 – Present</span></span>
+            <h3 data-i18n="exp.role2">Social Media Officer · Student Council</h3>
+            <p class="timeline__org">Escuela Politécnica Superior de Córdoba · <span data-i18n="exp.type2">Part-time · Hybrid</span></p>
+            <p data-i18n="exp.desc2">Digital strategy, content creation and institutional communication with the school's management. Spokesperson for the University of Córdoba at RITSI, the national network of Computer Engineering student councils, and organiser of academic and student events.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
     <!-- EDUCATION -->
     <section class="section" id="education">
       <div class="container">
         <header class="section__head">
-          <span class="section__num mono">04</span>
+          <span class="section__num mono">05</span>
           <h2 data-i18n="edu.title">Education</h2>
         </header>
         <ol class="timeline">
           <li class="timeline__item">
-            <span class="timeline__date mono" data-i18n="edu.date">In progress</span>
-            <h3 data-i18n="edu.degree">Bachelor's Degree in Computer Engineering</h3>
+            <span class="timeline__date mono">2023 – 2027</span>
+            <h3 data-i18n="edu.degree">Bachelor's Degree in Computer Engineering · Hardware &amp; Systems major</h3>
             <p class="timeline__org"><a class="link" href="https://www.uco.es/eps/es/descripcion-ing-informatica" target="_blank" rel="noopener">Universidad de Córdoba · Escuela Politécnica Superior</a></p>
-            <p data-i18n="edu.desc">Programming, data structures, databases, operating systems, networks, software engineering and web development.</p>
-          </li>
-          <li class="timeline__item">
-            <span class="timeline__date mono" data-i18n="edu.date2">Continuous</span>
-            <h3 data-i18n="edu.self">Self-directed learning</h3>
-            <p data-i18n="edu.selfdesc">Online courses and personal projects focused on C++, Python and cybersecurity fundamentals.</p>
+            <ul class="timeline__list">
+              <li data-i18n="edu.l1">Programming: C, C++ (OOP, templates, STL), Python and Java; data structures and complexity analysis.</li>
+              <li data-i18n="edu.l2">Systems &amp; architecture: operating systems, Linux administration, microprogramming, MIPS assembly, parallel computing (OpenMP, MPI) and performance evaluation.</li>
+              <li data-i18n="edu.l3">Embedded &amp; real-time: ARM LPC2300 (Keil), ESP32 (ESP-IDF), RMA scheduling, AADL, digital design with VHDL and electronics with OrCAD.</li>
+              <li data-i18n="edu.l4">Networks: C sockets, Cisco Packet Tracer and Wireshark.</li>
+              <li data-i18n="edu.l5">Software &amp; web engineering: IEEE 830 requirements, UML, Scrum, unit testing and Spring Boot.</li>
+              <li data-i18n="edu.l6">Artificial intelligence: expert systems in CLIPS, heuristic and adversarial search.</li>
+            </ul>
           </li>
         </ol>
       </div>
@@ -235,9 +308,9 @@
     <section class="section" id="contact">
       <div class="container">
         <div class="contact card">
-          <span class="section__num mono">05</span>
+          <span class="section__num mono">06</span>
           <h2 data-i18n="contact.title">Let's talk</h2>
-          <p data-i18n="contact.text">Have an internship, a project or just want to connect? My inbox is always open.</p>
+          <p data-i18n="contact.text">Looking for someone for software development, embedded systems or cybersecurity? I'd love to hear from you.</p>
           <div class="hero__cta contact__cta">
             <a class="btn btn--primary" href="mailto:gomezamaro.ale@gmail.com" data-i18n="contact.email">Send an email</a>
             <a class="btn btn--ghost" href="https://www.linkedin.com/in/alegomezamaro/" target="_blank" rel="noopener">LinkedIn</a>
@@ -254,6 +327,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
